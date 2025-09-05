@@ -64,3 +64,5 @@ end
 gem "solid_queue", "~> 1.1"
 
 gem "kamal", "~> 2.5", require: false
+
+gem "pyroscope", "~> 0.6.4"
